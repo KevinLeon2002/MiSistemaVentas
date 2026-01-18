@@ -10,4 +10,4 @@ def get_products():
 
 @app.post("/products", response_model=ProductOut)
 def post_product(payload: ProductCreate):
-    return crud.create_product(payload.name, payload.price)
+    return crud.create_product(payload.name, payload.price, payload.discount_percent)
